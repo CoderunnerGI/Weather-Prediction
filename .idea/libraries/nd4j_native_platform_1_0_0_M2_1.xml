@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="nd4j-native-platform-1.0.0-M2.1">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/nd4j-native-platform-1.0.0-M2.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
